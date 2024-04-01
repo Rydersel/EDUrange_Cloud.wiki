@@ -14,8 +14,7 @@
   - Guidelines and best practices for developing and contributing new challenges to the EDURANGE CTF Module.
 - [Troubleshooting](Troubleshooting)
   - Common issues and their solutions to help you resolve problems quickly.
-- [FAQ](FAQ)
-  - Answers to frequently asked questions regarding the EDURANGE CTF Module.
+
 
 ## Contributing
 
