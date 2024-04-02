@@ -6,7 +6,7 @@
 
 - [Getting Started](Getting-Started)
 - [Deploying Challenges to Google Cloud](Deploying-to-Google-Cloud)
-- [Flag Generation Methodology](Flag-Generation-Methodology)
+- [Flag Generation Methodology](Flag-Generation)
 - [Challenge Development](Challenge-Development)
 - [Troubleshooting](Troubleshooting)
 
