@@ -11,5 +11,6 @@ def generate_flag(seed):
     # Example using SHA-256 hash of the seed to generate a flag
     return hashlib.sha256(seed.encode()).hexdigest()
 ```
+### Diagram:
 
 ![Key Gen Diagram](https://github.com/Rydersel/EDURANGE_CTF_Module/blob/master/assets/Key-Generation-Diagram.png)
