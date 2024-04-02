@@ -12,4 +12,4 @@ def generate_flag(seed):
     return hashlib.sha256(seed.encode()).hexdigest()
 ```
 
-![Diagram](assets/Key-Generation-Diagram.png "Key-Generation-Diagram")
+![Key Gen Diagram](https://github.com/Rydersel/EDURANGE_CTF_Module/blob/master/assets/Key-Generation-Diagram.png)
