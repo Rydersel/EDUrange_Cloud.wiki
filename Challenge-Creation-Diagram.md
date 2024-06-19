@@ -1,0 +1,1 @@
+![Challenge Creation Diagram](https://github.com/Rydersel/EDURANGE_CTF_Module/blob/master/assets/Challenge-Creation-Diagram.svg)
