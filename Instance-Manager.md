@@ -61,7 +61,7 @@ Example:
 curl -X POST http://<api-url>/api/start-challenge -H "Content-Type: application/json" -d '{"user_id": "user123", "challenge_image": "challenge_image:latest"}'
 ```
 
-## 2. Ingress Instance Manager** (```ingress-instance-manager.py```)
+## Ingress Instance Manager (```ingress-instance-manager.py```)
 
 
 
