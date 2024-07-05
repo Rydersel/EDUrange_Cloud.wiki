@@ -7,5 +7,5 @@ The Instance Manager system orchestrates the creation and management of [challen
 
 # Overview of Components
 **1.Flask API (app.py)**
-- 
+> * 
 **2.Ingress Instance Manager (ingress-instance-manager.py):**
