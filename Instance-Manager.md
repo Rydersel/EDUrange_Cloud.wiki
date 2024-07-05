@@ -43,9 +43,9 @@ The Flask API provides two main endpoints: ```/api/start-challenge``` and ```/ap
 ```
 **Response:**
 
-**Success:** Returns the deployment name and the challenge URL.
+Success**: Returns the deployment name and the challenge URL.
 
-**Error:** Returns an error message and status code 400 if the request payload is missing required keys.
+Error: Returns an error message and status code 400 if the request payload is missing required keys.
 
 **Functionality:**
 
@@ -61,8 +61,34 @@ Example:
 curl -X POST http://<api-url>/api/start-challenge -H "Content-Type: application/json" -d '{"user_id": "user123", "challenge_image": "challenge_image:latest"}'
 ```
 
+### End Challenge Checkpoint
+
+```POST /api/end-challenge```
+
+**Request Payload:**
+
+{ "deployment_name": "name_of_the_deployment" }
+**Response:**
+
+Success: Returns a message indicating the challenge has ended.
+
+Error: Returns an error message and status code 400 if the request payload is missing required keys.
+
+**Functionality:**
+
+Extracts ```deployment_name``` from the request payload.
+
+Calls ```delete_challenge_pod``` to delete the Kubernetes resources associated with the deployment.
+
+Example:
+```
+curl -X POST http://<api-url>/api/end-challenge -H "Content-Type: application/json" -d '{"deployment_name": "ctfchal-user123-1234"}'
+```
+
 ## Ingress Instance Manager (```ingress-instance-manager.py```)
 This script contains functions that interact with the Kubernetes API to create and delete resources as needed.
+
+###
 
 
 
