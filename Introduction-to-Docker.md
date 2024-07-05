@@ -1,10 +1,10 @@
 ## What is Docker?
-Docker is a platform for developing, shipping, and running applications inside containers. Containers allow a developer to package up an application with all the parts it needs, such as libraries and other dependencies, and ship it all out as one package. By doing so, the application will run on any other machine regardless of any customized settings that machine might have that could differ from the machine used for writing and testing the code.
+Docker is a platform for developing, shipping, and running applications inside containers. Containers allow a developer to package up an application with all the parts it needs, such as libraries and other dependencies, and ship it all out as one package. By doing so, the application will run on any other machine regardless of any customized settings that the machine might have that could differ from the machine used for writing and testing the code.
 
 ## Benefits of Docker
 **Portability:** Docker containers can run on any system that supports Docker, making it easy to move applications across different environments.
 
-**Consistency:** Ensures that applications run the same way on development, staging, and production environments.
+**Consistency:** Ensures that applications run the same way in development, staging, and production environments.
 
 **Isolation:** Containers encapsulate all dependencies, libraries, and configurations needed to run the application, avoiding conflicts between software components.
 
@@ -44,7 +44,7 @@ CMD ["node", "app.js"]
 
 **2. Build the Docker Image**
 
-Once the Dockerfile is created, you can build the Docker image using the docker build command.
+Once the Dockerfile is created, you can build the Docker image using the Docker build command.
 
 ```
 docker build -t my-node-app .
@@ -65,7 +65,7 @@ This command runs the container and maps port 3000 of the host to port 3000 of t
 ## Pushing Docker Images to a Repository
 Once you have built your Docker image, you can push it to a Docker registry, such as Docker Hub, to share it with others or deploy it to a production environment.
 
-**1. Login to Docker Hub**
+**1. Log in to Docker Hub**
 
 First, log in to your Docker Hub account.
 
@@ -93,7 +93,7 @@ This command uploads your image to Docker Hub, making it available in your repos
 
 **4. Pull the Docker Image**
 
-To run the image on another machine, you can pull it from Docker Hub.
+You can pull the image from Docker Hub to run it on another machine.
 
 ```
 docker pull your-dockerhub-username/my-node-app
@@ -110,14 +110,14 @@ Docker is a powerful tool that simplifies the process of developing, shipping, a
 
 This was just a brief overview/refresher on the basics of Docker. If Docker is completely new to you, we recommend taking a look at the following resources:
 
-[Docker Documentation](https://docs.docker.com/) - The official Docker documentation provides comprehensive guides and tutorials to get you started with Docker.
+[Docker Documentation](https://docs.docker.com/) - The official Docker documentation provides comprehensive guides and tutorials to help you get started with Docker.
 
-[Docker Hub](https://hub.docker.com/) - Explore and share container images, and find many pre-built images that can help you understand how Docker works.
+[Docker Hub](https://hub.docker.com/) - Explore and share container images and find many pre-built images that can help you understand how Docker works.
 
-[Docker for Beginners - A Full Free Course](https://www.youtube.com/watch?v=3c-iBn73dDE) - An in depth video tutorial that offers a step-by-step guide to learning Docker from scratch.
+[Docker for Beginners - A Full Free Course](https://www.youtube.com/watch?v=3c-iBn73dDE) - An in-depth video tutorial that offers a step-by-step guide to learning Docker from scratch.
 
 [Learn Docker in 7 Easy Steps - Full Beginner's Tutorial](https://www.youtube.com/watch?v=gAkwW2tuIqE) - Great tutorial if you do not have time for the entire Docker for Beginners Course
 
 [Play with Docker](https://labs.play-with-docker.com/) - An online playground for Docker where you can experiment with Docker commands and create containers in a matter of minutes.
 
-These resources will provide you with a deeper understanding of Docker and how to effectively use it in your development workflow.
+These resources will provide you with a deeper understanding of Docker and how to use it effectively in your development workflow.
