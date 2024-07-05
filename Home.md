@@ -1,11 +1,11 @@
 # Table of Contents
 
-## General Knowledge:
+## General Knowledge
 [Introduction to Docker](Introduction-to-Docker)
 
 [Introduction to Kubernetes](Introduction-to-Kubernetes)
 
-## Framework:
+## Framework
 [Instance Manager](Instance-Manager)
 
 [Challenge Pod](Challenge-Pod)
