@@ -12,7 +12,8 @@ Docker is a platform for developing, shipping, and running applications inside c
 
 **Efficiency:** Containers are lightweight and share the host system's kernel, making them more efficient than traditional virtual machines.
 
-Dockerizing an Application
+##Dockerizing an Application
+
 Dockerizing an application involves creating a Docker image that contains everything needed to run the application. Below are the steps to dockerize a simple Node.js application as an example:
 
 Create a Dockerfile
