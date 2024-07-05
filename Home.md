@@ -11,7 +11,7 @@
 - [Troubleshooting](Troubleshooting)
 
 
-## Contributing
+# Contributing
 
 We welcome contributions from the community! If you're interested in enhancing the EDURANGE CTF Module or contributing challenges, please see our [Contribution Guidelines](Contribution-Guidelines).
 
