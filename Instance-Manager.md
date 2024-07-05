@@ -144,6 +144,26 @@ core_api.create_namespaced_service(namespace="default", body=service)
 networking_v1.create_namespaced_ingress(namespace="default", body=ingress)
 ```
 
+**2. Deleting a Challenge Pod**
+
+**Step 1:** Delete the pod.
+
+```
+core_api.delete_namespaced_pod(name=pod_name, namespace="default", body=client.V1DeleteOptions(propagation_policy='Foreground'))
+```
+
+**Step 2:** Delete the service.
+
+```
+core_api.delete_namespaced_service(name=f"service-{pod_name}", namespace="default")
+```
+
+**Step 3:** Delete the ingress.
+
+```
+networking_v1.delete_namespaced_ingress(name=f"ingress-{pod_name}", namespace="default")
+```
+
 ## YAML Template (```challenge-template.yaml```)
 
 ### Components
