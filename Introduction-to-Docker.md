@@ -110,7 +110,7 @@ Docker is a powerful tool that simplifies the process of developing, shipping, a
 
 This was just a brief overview/refresher on the basics of Docker. If Docker is completely new to you, we recommend taking a look at the following resources:
 
-[Docker Documentation -](https://docs.docker.com/) The official Docker documentation provides comprehensive guides and tutorials to get you started with Docker.
+[Docker Documentation](https://docs.docker.com/) - The official Docker documentation provides comprehensive guides and tutorials to get you started with Docker.
 
 [Docker Hub](https://hub.docker.com/) - Explore and share container images, and find many pre-built images that can help you understand how Docker works.
 
