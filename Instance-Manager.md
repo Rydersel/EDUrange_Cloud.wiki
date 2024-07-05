@@ -22,3 +22,5 @@ The Instance Manager system orchestrates the creation and management of [challen
 ### YAML Template (challenge-template.yaml)
 
 1. Defines the structure and configuration of the Kubernetes resources needed for a challenge environment. 
+
+![Challenge Creation Diagram](https://github.com/Rydersel/EDUrange_Cloud/blob/master/assets/Challenge-Creation-Diagram.svg)
