@@ -1,1 +1,13 @@
-(Work in Progress)
+## A living document outlining the currently supported and planned challenge types.
+
+- Full Virtualized OS (Command Shell Access)  
+  ![SUPPORTED](https://img.shields.io/badge/SUPPORTED-28a745)
+
+- Web Challenges  
+  ![IN DEVELOPMENT](https://img.shields.io/badge/IN%20DEVELOPMENT-ffeb3b)
+
+- Jailed Virtualized OS (Command Shell Access)  
+  ![IN DEVELOPMENT](https://img.shields.io/badge/IN%20DEVELOPMENT-ffeb3b)
+
+- Packet Analysis (Via Cloudshark)  
+  ![PLANNED](https://img.shields.io/badge/PLANNED-9c27b0)
