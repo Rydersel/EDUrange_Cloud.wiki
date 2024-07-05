@@ -25,6 +25,9 @@ The Instance Manager system orchestrates the creation and management of [challen
 
 ![Challenge Creation Diagram](https://github.com/Rydersel/EDUrange_Cloud/blob/master/assets/Challenge-Creation-Diagram.svg)
 
-UML Sequence Diagram of challenge creation using the Instance Manager (via Flask API)
+__UML Sequence Diagram of challenge creation using the Instance Manager (via Flask API)__
+
+# Flask API (```app.py```)
+The Flask API provides two main endpoints: ```/api/start-challenge``` and ```/api/end-challenge```.
 
 
