@@ -1,4 +1,5 @@
-> [!NOTE] Prerequisites
+> [!NOTE] 
+> Prerequisites
 > 1. Basic understanding of [Docker](https://edurange.atlassian.net/wiki/spaces/EC/pages/3506442)
 
 ## What is Kubernetes?
