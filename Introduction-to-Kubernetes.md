@@ -12,3 +12,34 @@ Kubernetes provides a framework to run distributed systems resiliently. It manag
 ## Using YAML for Deploying Pods
 
 In Kubernetes, YAML (Yet Another Markup Language) files are used to define the desired state of the application's components, such as pods, services, and deployments. A YAML file specifies the configuration for these components, including details like container images, resource requirements, and networking settings. To deploy a pod, you write a YAML configuration file that describes the pod's properties and then apply this file to the Kubernetes cluster using the kubectl apply command. Kubernetes processes the YAML file and ensures that the described pods are created and maintained in the desired state.
+
+Here is a basic example of a YAML file to deploy a pod:
+
+```
+apiVersion: v1
+kind: Pod
+metadata:
+  name: example-pod
+spec:
+  containers:
+  - name: example-container
+    image: nginx:latest
+    ports:
+    - containerPort: 80
+```
+
+In this example:
+
+```apiVersion```: v1 specifies the API version.
+
+```kind```: Pod indicates that the configuration is for a pod.
+
+```metadata``` contains the pod's metadata, including its name (example-pod).
+
+```spec``` defines the specification of the pod.
+
+```containers``` lists the containers within the pod. Here, it specifies one container named ```example-container```.
+
+```image```: nginx:latest indicates the container image to use.
+
+ports specifies the port mappings, with containerPort: 80 indicating that port 80 in the container will be exposed.
