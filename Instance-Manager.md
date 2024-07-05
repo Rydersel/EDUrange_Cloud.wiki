@@ -108,7 +108,7 @@ Creates a Kubernetes pod, service, and ingress object.
 
 Deletes the specified pod, service, and ingress from the Kubernetes cluster.
 
-### Example Workflow
+**Example Workflow**
 
 **1. Creating a Challenge Pod**
 
