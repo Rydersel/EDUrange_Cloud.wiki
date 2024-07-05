@@ -31,6 +31,37 @@ __UML Sequence Diagram of challenge creation using the Instance Manager (via Fla
 The Flask API provides two main endpoints: ```/api/start-challenge``` and ```/api/end-challenge```.
 
 ## Endpoints
-**Start Challenge Endpoint ```POST /api/start-challenge```**
+**1. Start Challenge Endpoint** ```POST /api/start-challenge```
+
+**Request Payload:**
+
+```
+{
+  "user_id": "unique_user_identifier",
+  "challenge_image": "docker_image_for_challenge"
+}
+```
+**Response:**
+
+**Success:** Returns the deployment name and the challenge URL.
+
+Error: Returns an error message and status code 400 if the request payload is missing required keys.
+
+Functionality:
+
+Extracts user_id and challenge_image from the request payload.
+
+Calls create_pod_service_and_ingress to create the necessary Kubernetes resources.
+
+Returns the deployment name and challenge URL on success.
+
+Example:
+
+
+
+curl -X POST http://<api-url>/api/start-challenge -H "Content-Type: application/json" -d '{"us
+
+
+
 
 
