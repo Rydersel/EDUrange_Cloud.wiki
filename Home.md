@@ -1,20 +1,20 @@
 # Table of Contents
 
 ## Knowledge Prerequisites
-[Introduction to Docker](Introduction-to-Docker)
+* [Introduction to Docker](Introduction-to-Docker)
 
-[Introduction to Kubernetes](Introduction-to-Kubernetes)
+* [Introduction to Kubernetes](Introduction-to-Kubernetes)
 
 ## Framework
-[Instance Manager](Instance-Manager)
+* [Instance Manager](Instance-Manager)
 
-[Challenge Pod](Challenge-Pod)
+* [Challenge Pod](Challenge-Pod)
 
-[WebOS](WebOS)
+* [WebOS](WebOS)
 
-[Modules](Modules)
+* [Modules](Modules)
 
-[Supported Challenge Types](Supported-Challenge-Types)
+* [Supported Challenge Types](Supported-Challenge-Types)
 
 # Introduction to EDURange Cloud
 
