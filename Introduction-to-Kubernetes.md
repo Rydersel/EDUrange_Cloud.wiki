@@ -1,3 +1,4 @@
+## What is Kubernetes:
 [Kubernetes](https://kubernetes.io/) is an open-source container orchestration platform that automates the deployment, scaling, and management of containerized applications. A container is a lightweight, standalone executable package that includes everything needed to run a piece of software, such as code, runtime, libraries, and system tools. Kubernetes groups containers into logical units called "pods" for easy management and discovery.
 
  
