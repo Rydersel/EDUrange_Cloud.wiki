@@ -42,4 +42,4 @@ In this example:
 
 ```image```: nginx:latest indicates the container image to use.
 
-ports specifies the port mappings, with containerPort: 80 indicating that port 80 in the container will be exposed.
+```ports``` specifies the port mappings, with containerPort: 80 indicating that port 80 in the container will be exposed.
