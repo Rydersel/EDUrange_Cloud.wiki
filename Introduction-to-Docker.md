@@ -1,4 +1,4 @@
-## Introduction to Docker
+# Introduction to Docker
 ## What is Docker?
 Docker is a platform for developing, shipping, and running applications inside containers. Containers allow a developer to package up an application with all the parts it needs, such as libraries and other dependencies, and ship it all out as one package. By doing so, the application will run on any other machine regardless of any customized settings that machine might have that could differ from the machine used for writing and testing the code.
 
