@@ -17,4 +17,4 @@ The Instance Manager system orchestrates the creation and management of [challen
 
 1. Handles the creation of Kubernetes resources (pods, services, ingress) based on user requests.
 
-2. Manages the configuration and deployment of [challenge pods](Challenge-Pods).
+2. Manages the configuration and deployment of [challenge pods](Challenge-Pod).
