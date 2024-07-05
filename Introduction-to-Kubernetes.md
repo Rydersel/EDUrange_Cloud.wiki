@@ -1,4 +1,4 @@
-> [!NOTE] 
+> [!IMPORTANT] 
 > Prerequisites:
 > 1. Basic understanding of [Docker](Introduction-to-Docker)
 
