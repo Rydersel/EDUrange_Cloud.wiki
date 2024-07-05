@@ -1,1 +1,0 @@
-![Execution Diagram](https://github.com/Rydersel/EDURANGE_CTF_Module/blob/master/assets/Execution-Diagram.svg)
