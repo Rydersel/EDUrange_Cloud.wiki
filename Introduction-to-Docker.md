@@ -15,7 +15,7 @@ Docker is a platform for developing, shipping, and running applications inside c
 ## Dockerizing an Application
 Dockerizing an application involves creating a Docker image that contains everything needed to run the application. Below are the steps to dockerize a simple Node.js application as an example:
 
-Create a Dockerfile
+**1. Create a Dockerfile**
 
 A Dockerfile is a script that contains a series of instructions on how to build a Docker image for your application.
 
