@@ -1,17 +1,17 @@
-Introduction to Docker
-What is Docker?
+## Introduction to Docker
+### What is Docker?
 Docker is a platform for developing, shipping, and running applications inside containers. Containers allow a developer to package up an application with all the parts it needs, such as libraries and other dependencies, and ship it all out as one package. By doing so, the application will run on any other machine regardless of any customized settings that machine might have that could differ from the machine used for writing and testing the code.
 
-Benefits of Docker
-Portability: Docker containers can run on any system that supports Docker, making it easy to move applications across different environments.
+## Benefits of Docker
+**Portability:** Docker containers can run on any system that supports Docker, making it easy to move applications across different environments.
 
-Consistency: Ensures that applications run the same way on development, staging, and production environments.
+**Consistency:** Ensures that applications run the same way on development, staging, and production environments.
 
-Isolation: Containers encapsulate all dependencies, libraries, and configurations needed to run the application, avoiding conflicts between software components.
+**Isolation:** Containers encapsulate all dependencies, libraries, and configurations needed to run the application, avoiding conflicts between software components.
 
-Scalability: Docker makes it simple to scale applications by adding or removing containers dynamically based on demand.
+**Scalability:** Docker makes it simple to scale applications by adding or removing containers dynamically based on demand.
 
-Efficiency: Containers are lightweight and share the host system's kernel, making them more efficient than traditional virtual machines.
+**Efficiency:** Containers are lightweight and share the host system's kernel, making them more efficient than traditional virtual machines.
 
 Dockerizing an Application
 Dockerizing an application involves creating a Docker image that contains everything needed to run the application. Below are the steps to dockerize a simple Node.js application as an example:
