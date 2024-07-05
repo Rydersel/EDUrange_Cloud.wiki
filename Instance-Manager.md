@@ -92,6 +92,12 @@ This script contains functions that interact with the Kubernetes API to create a
 
 ### Example Workflow
 
+## YAML Template (```challenge-template.yaml```)
 
+### Components
+
+##Understanding Ingress in Kubernetes
+
+Ingress is a Kubernetes resource that manages external access to services within a cluster (it is basically a reverse proxy but for Kubernetes), typically over HTTP and HTTPS. It acts as an entry point for external traffic, routing it to the appropriate service based on the defined rules. Ingress can handle complex routing configurations, including SSL termination, name-based virtual hosting, and path-based routing, making it a powerful tool for exposing services to the outside world. This allows users to access services using friendly URLs rather than IP addresses and ports.
 
 
