@@ -88,7 +88,9 @@ curl -X POST http://<api-url>/api/end-challenge -H "Content-Type: application/js
 ## Ingress Instance Manager (```ingress-instance-manager.py```)
 This script contains functions that interact with the Kubernetes API to create and delete resources as needed.
 
-###
+### Key Functions
+
+### Example Workflow
 
 
 
