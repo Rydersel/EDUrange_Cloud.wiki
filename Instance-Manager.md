@@ -30,7 +30,7 @@ __UML Sequence Diagram of challenge creation using the Instance Manager (via Fla
 ## Flask API (```app.py```)
 The Flask API provides two main endpoints: ```/api/start-challenge``` and ```/api/end-challenge```.
 
-### Endpoints
+**Endpoints**
 **1. Start Challenge Endpoint** ```POST /api/start-challenge```
 
 **Request Payload:**
@@ -61,7 +61,7 @@ Example:
 curl -X POST http://<api-url>/api/start-challenge -H "Content-Type: application/json" -d '{"user_id": "user123", "challenge_image": "challenge_image:latest"}'
 ```
 
-### End Challenge Checkpoint
+**End Challenge Checkpoint**
 
 ```POST /api/end-challenge```
 
@@ -88,7 +88,7 @@ curl -X POST http://<api-url>/api/end-challenge -H "Content-Type: application/js
 ## Ingress Instance Manager (```ingress-instance-manager.py```)
 This script contains functions that interact with the Kubernetes API to create and delete resources as needed.
 
-### Key Functions
+**Key Functions**
 
 1. ```create_pod_service_and_ingress```
 
@@ -166,7 +166,7 @@ networking_v1.delete_namespaced_ingress(name=f"ingress-{pod_name}", namespace="d
 
 ## YAML Template (```challenge-template.yaml```)
 
-### Components
+**Components**
 
 ## Understanding Ingress in Kubernetes
 
