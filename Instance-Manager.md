@@ -58,7 +58,7 @@ Returns the deployment name and challenge URL on success.
 Example:
 
 ```
-curl -X POST http://<api-url>/api/start-challenge -H "Content-Type: application/json" -d '{"us
+curl -X POST http://<api-url>/api/start-challenge -H "Content-Type: application/json" -d '{"user_id": "user123", "challenge_image": "challenge_image:latest"}'
 ```
 
 
