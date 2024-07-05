@@ -90,13 +90,31 @@ This script contains functions that interact with the Kubernetes API to create a
 
 ### Key Functions
 
+1. ```create_pod_service_and_ingress```
+
+Coordinates the creation of a pod, service, and ingress for a challenge environment.
+
+Generates a unique instance name and URL for each challenge.
+
+2. ```create_challenge_pod```
+
+Reads the YAML template file to create Kubernetes resource specifications.
+
+Customizes the specifications with user-specific information and dynamically sets the challenge image.
+
+Creates a Kubernetes pod, service, and ingress object.
+
+3. ```delete_challenge_pod```
+
+Deletes the specified pod, service, and ingress from the Kubernetes cluster.
+
 ### Example Workflow
 
 ## YAML Template (```challenge-template.yaml```)
 
 ### Components
 
-##Understanding Ingress in Kubernetes
+## Understanding Ingress in Kubernetes
 
 Ingress is a Kubernetes resource that manages external access to services within a cluster (it is basically a reverse proxy but for Kubernetes), typically over HTTP and HTTPS. It acts as an entry point for external traffic, routing it to the appropriate service based on the defined rules. Ingress can handle complex routing configurations, including SSL termination, name-based virtual hosting, and path-based routing, making it a powerful tool for exposing services to the outside world. This allows users to access services using friendly URLs rather than IP addresses and ports.
 
