@@ -27,7 +27,7 @@ The Instance Manager system orchestrates the creation and management of [challen
 
 __UML Sequence Diagram of challenge creation using the Instance Manager (via Flask API)__
 
-# Flask API (```app.py```)
+## Flask API (```app.py```)
 The Flask API provides two main endpoints: ```/api/start-challenge``` and ```/api/end-challenge```.
 
 ### Endpoints
