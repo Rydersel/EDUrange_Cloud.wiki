@@ -40,6 +40,6 @@ In this example:
 
 ```containers``` lists the containers within the pod. Here, it specifies one container named ```example-container```.
 
-```image```: nginx:latest indicates the container image to use.
+```image: nginx:latest``` indicates the container image to use.
 
 ```ports``` specifies the port mappings, with containerPort: 80 indicating that port 80 in the container will be exposed.
