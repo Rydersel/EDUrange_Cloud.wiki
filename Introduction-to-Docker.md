@@ -65,7 +65,7 @@ This command runs the container and maps port 3000 of the host to port 3000 of t
 ## Pushing Docker Images to a Repository
 Once you have built your Docker image, you can push it to a Docker registry, such as Docker Hub, to share it with others or deploy it to a production environment.
 
-**1. Login to Docker Hub **
+**1. Login to Docker Hub**
 
 First, log in to your Docker Hub account.
 
