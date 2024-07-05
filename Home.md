@@ -2,7 +2,7 @@
 
 
 
-## Quick Links
+# Quick Links
 
 - [Getting Started](Getting-Started)
 - [Deploying Challenges to Google Cloud](Deploying-to-Google-Cloud)
