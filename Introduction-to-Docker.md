@@ -20,7 +20,7 @@ Dockerizing an application involves creating a Docker image that contains everyt
 A Dockerfile is a script that contains a series of instructions on how to build a Docker image for your application.
 
 
-
+```
 # Use the official Node.js image from the Docker Hub
 FROM node:14
 # Create and set the working directory
@@ -35,7 +35,7 @@ COPY . .
 EXPOSE 3000
 # Command to run the application
 CMD ["node", "app.js"]
- 
+```
 
 Build the Docker Image
 
