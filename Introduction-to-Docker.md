@@ -1,7 +1,7 @@
-## What is Docker?
+# What is Docker?
 Docker is a platform for developing, shipping, and running applications inside containers. Containers allow a developer to package up an application with all the parts it needs, such as libraries and other dependencies, and ship it all out as one package. By doing so, the application will run on any other machine regardless of any customized settings that the machine might have that could differ from the machine used for writing and testing the code.
 
-## Benefits of Docker
+# Benefits of Docker
 **Portability:** Docker containers can run on any system that supports Docker, making it easy to move applications across different environments.
 
 **Consistency:** Ensures that applications run the same way in development, staging, and production environments.
