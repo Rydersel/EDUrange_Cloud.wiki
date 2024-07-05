@@ -1,6 +1,6 @@
 # Table of Contents
 
-## General Knowledge
+## Knowledge Prerequisites
 [Introduction to Docker](Introduction-to-Docker)
 
 [Introduction to Kubernetes](Introduction-to-Kubernetes)
