@@ -6,10 +6,11 @@ The Instance Manager system orchestrates the creation and management of [challen
 > 2. Familiarity with reading [UML Sequence diagrams ](https://www.geeksforgeeks.org/unified-modeling-language-uml-sequence-diagrams/)(Highly Recommended)
 
 # Overview of Components
-**1.Flask API (app.py)**
 
-*Provides RESTful endpoints to start and end challenge environments. 
+## Flask API (app.py)##
 
-*Uses the Kubernetes API to create and manage resources in the cluster.
+1. Provides RESTful endpoints to start and end challenge environments. 
 
-**2.Ingress Instance Manager (ingress-instance-manager.py):**
+2. Uses the Kubernetes API to create and manage resources in the cluster.
+
+## Ingress Instance Manager (ingress-instance-manager.py):##
