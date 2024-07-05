@@ -30,4 +30,7 @@ __UML Sequence Diagram of challenge creation using the Instance Manager (via Fla
 # Flask API (```app.py```)
 The Flask API provides two main endpoints: ```/api/start-challenge``` and ```/api/end-challenge```.
 
+## Endpoints
+**Start Challenge Endpoint ```POST /api/start-challenge```**
+
 
