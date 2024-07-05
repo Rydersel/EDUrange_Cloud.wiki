@@ -7,19 +7,19 @@ The Instance Manager system orchestrates the creation and management of [challen
 
 # Overview of Components
 
-** Flask API (app.py)
+** Flask API (app.py):**
 
 1. Provides RESTful endpoints to start and end challenge environments. 
 
 2. Uses the Kubernetes API to create and manage resources in the cluster.
 
-** Ingress Instance Manager (ingress-instance-manager.py)
+** Ingress Instance Manager (ingress-instance-manager.py):**
 
 1. Handles the creation of Kubernetes resources (pods, services, ingress) based on user requests.
 
 2. Manages the configuration and deployment of [challenge pods](Challenge-Pod).
 
-** YAML Template (challenge-template.yaml)
+** YAML Template (challenge-template.yaml):**
 
 1. Defines the structure and configuration of the Kubernetes resources needed for a challenge environment. 
 
