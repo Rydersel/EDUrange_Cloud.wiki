@@ -1,1 +1,1 @@
-(Work in progress)
+The Instance Manager system orchestrates the creation and management of [challenge pods](Challenge-Pods) for users in a Kubernetes cluster. This section provides an overview of the Instance Manager's components and explains how it functions.
