@@ -6,7 +6,7 @@
 
 ## Introduction to EDURange Cloud
 
-# No Local Setup Required
+### No Local Setup Required
 
 ## License
 
