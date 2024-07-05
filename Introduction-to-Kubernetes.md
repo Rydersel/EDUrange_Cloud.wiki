@@ -43,3 +43,9 @@ In this example:
 ```image: nginx:latest``` indicates the container image to use.
 
 ```ports``` specifies the port mappings, with containerPort: 80 indicating that port 80 in the container will be exposed.
+
+To deploy this pod, save the YAML content to a file (e.g., pod.yaml) and run the following command:
+
+```
+kubectl apply -f pod.yaml
+```
