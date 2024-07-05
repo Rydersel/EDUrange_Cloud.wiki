@@ -45,21 +45,21 @@ The Flask API provides two main endpoints: ```/api/start-challenge``` and ```/ap
 
 **Success:** Returns the deployment name and the challenge URL.
 
-Error: Returns an error message and status code 400 if the request payload is missing required keys.
+**Error:** Returns an error message and status code 400 if the request payload is missing required keys.
 
-Functionality:
+**Functionality:**
 
-Extracts user_id and challenge_image from the request payload.
+Extracts ```user_id``` and ```challenge_image``` from the request payload.
 
-Calls create_pod_service_and_ingress to create the necessary Kubernetes resources.
+Calls ```create_pod_service_and_ingress``` to create the necessary Kubernetes resources.
 
 Returns the deployment name and challenge URL on success.
 
 Example:
 
-
-
+```
 curl -X POST http://<api-url>/api/start-challenge -H "Content-Type: application/json" -d '{"us
+```
 
 
 
