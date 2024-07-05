@@ -168,6 +168,91 @@ networking_v1.delete_namespaced_ingress(name=f"ingress-{pod_name}", namespace="d
 
 **Components**
 
+**1. Pod**
+
+Defines the containers, images, ports, and security context for the challenge environment.
+
+```
+apiVersion: v1
+kind: Pod
+metadata:
+  name: challenge-pod
+  labels:
+    app: challenge
+spec:
+  containers:
+  - name: challenge-container
+    image: gcr.io/edurangectf/debiantest  # Gets overwritten anyway
+    ports:
+    - containerPort: 22
+      name: ssh
+    securityContext:
+      runAsUser: 0  # Run as root user
+      privileged: false
+  - name: bridge
+    image: gcr.io/edurangectf/bridge:latest
+    ports:
+    - containerPort: 5000
+      name: http
+    env:
+    - name: CHALLENGE_CONTAINER_NAME
+      value: "challenge-container"
+  - name: webos
+    image: gcr.io/edurangectf/webos
+    ports:
+    - containerPort: 3000
+      name: http
+    env:
+    - name: CHALLENGE_API_URL
+      value: "http://localhost:5000/execute"
+
+```
+
+**2. Service**
+
+Exposes the application running in the pod to other services within the cluster.Example:
+
+```
+apiVersion: v1
+kind: Service
+metadata:
+  name: challenge-service
+spec:
+  selector:
+    app: challenge
+  ports:
+  - protocol: TCP
+    port: 80
+    targetPort: 3000  # Expose the WebOS container
+  type: ClusterIP
+```
+
+**3. Ingress**
+
+Manages external access to the services, typically HTTP. 
+
+```
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: challenge-ingress
+  annotations:
+    nginx.ingress.kubernetes.io/use-regex: "true"
+spec:
+  ingressClassName: nginx
+  rules:
+  - host: challenge.rydersel.cloud  # This will be replaced dynamically
+    http:
+      paths:
+      - path: /
+        pathType: ImplementationSpecific
+        backend:
+          service:
+            name: challenge-service
+            port:
+              number: 80
+```
+
 ## Understanding Ingress in Kubernetes
 
 Ingress is a Kubernetes resource that manages external access to services within a cluster (it is basically a reverse proxy but for Kubernetes), typically over HTTP and HTTPS. It acts as an entry point for external traffic, routing it to the appropriate service based on the defined rules. Ingress can handle complex routing configurations, including SSL termination, name-based virtual hosting, and path-based routing, making it a powerful tool for exposing services to the outside world. This allows users to access services using friendly URLs rather than IP addresses and ports.
