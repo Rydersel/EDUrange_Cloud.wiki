@@ -12,7 +12,7 @@ Docker is a platform for developing, shipping, and running applications inside c
 
 **Efficiency:** Containers are lightweight and share the host system's kernel, making them more efficient than traditional virtual machines.
 
-## Dockerizing an Application
+# Dockerizing an Application
 Dockerizing an application involves creating a Docker image that contains everything needed to run the application. Below are the steps to dockerize a simple Node.js application as an example:
 
 **1. Create a Dockerfile**
@@ -62,7 +62,7 @@ docker run -p 3000:3000 my-node-app
 
 This command runs the container and maps port 3000 of the host to port 3000 of the container.
 
-## Pushing Docker Images to a Repository
+# Pushing Docker Images to a Repository
 Once you have built your Docker image, you can push it to a Docker registry, such as Docker Hub, to share it with others or deploy it to a production environment.
 
 **1. Log in to Docker Hub**
@@ -105,7 +105,7 @@ Then, you can run the pulled image as a container.
 docker run -p 3000:3000 your-dockerhub-username/my-node-app
 ```
 
-## Conclusion
+# Conclusion
 Docker is a powerful tool that simplifies the process of developing, shipping, and running applications. By containerizing applications, developers can ensure consistency across different environments, achieve greater portability, and scale their applications efficiently. Dockerizing an application involves creating a Dockerfile, building an image, and running it as a container. Pushing Docker images to a registry like Docker Hub allows for easy sharing and deployment of applications.
 
 This was just a brief overview/refresher on the basics of Docker. If Docker is completely new to you, we recommend taking a look at the following resources:
