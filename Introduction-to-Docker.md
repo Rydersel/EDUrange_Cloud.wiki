@@ -43,22 +43,24 @@ EXPOSE 3000
 CMD ["node", "app.js"]
 ```
 
-Build the Docker Image
+**2. Build the Docker Image**
 
 Once the Dockerfile is created, you can build the Docker image using the docker build command.
 
-
-
+```
 docker build -t my-node-app .
+```
+
 This command builds an image named my-node-app based on the instructions in the Dockerfile.
 
-Run the Docker Container
+**3. Run the Docker Container**
 
 After building the image, you can run it as a container using the docker run command.
 
-
-
+```
 docker run -p 3000:3000 my-node-app
+```
+
 This command runs the container and maps port 3000 of the host to port 3000 of the container.
 
 Pushing Docker Images to a Repository
