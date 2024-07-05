@@ -2,4 +2,5 @@ The Instance Manager system orchestrates the creation and management of [challen
 
 > [!IMPORTANT]  
 > Prerequisites:
-> > Crucial information necessary for users to succeed.
+> Basic understanding of [Kubernetes](Introduction-to-Kubernetes)
+> Familiarity with reading [UML Sequence diagrams ](https://www.geeksforgeeks.org/unified-modeling-language-uml-sequence-diagrams/)(Not required but recommended)
