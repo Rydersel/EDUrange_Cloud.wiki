@@ -4,11 +4,11 @@
 
 ## Framework:
 
-## Introduction to EDURange Cloud
+# Introduction to EDURange Cloud
 
-### No Local Setup Required
+## No Local Setup Required
 
-## License
+# License
 
 The EDURANGE CTF Module is open-source software licensed under the MIT license. For more information, please see our [License](License) page.
 
