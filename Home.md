@@ -4,7 +4,7 @@
 
 # Quick Links
 
-- [Getting Started](Getting-Started)
+- [Challenge Pod](Challenge-Pod)
 - [Deploying Challenges to Google Cloud](Deploying-to-Google-Cloud)
 - [Flag Generation Methodology](Flag-Generation)
 - [Challenge Development](Challenge-Development)
