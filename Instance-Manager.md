@@ -6,4 +6,4 @@ The Instance Manager system orchestrates the creation and management of [challen
 > 2. Familiarity with reading [UML Sequence diagrams ](https://www.geeksforgeeks.org/unified-modeling-language-uml-sequence-diagrams/)(Highly Recommended)
 
 # Overview of Components
-** 1. Flask API (app.py)**
+**1. Flask API (app.py)**
