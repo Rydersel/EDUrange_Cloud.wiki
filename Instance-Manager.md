@@ -110,6 +110,40 @@ Deletes the specified pod, service, and ingress from the Kubernetes cluster.
 
 ### Example Workflow
 
+**1. Creating a Challenge Pod**
+
+**Step 1:** Load Kubernetes configuration.
+
+```
+config.load_incluster_config()
+```
+
+**Step 2:** Generate a unique flag for the user.
+
+```
+flag = generate_unique_flag(user_id)
+```
+
+**Step 3:** Create a Kubernetes secret to store the flag.
+
+```
+secret_name = create_flag_secret(user_id, flag)
+```
+
+**Step 4:** Read and customize the YAML template file (challenge-template.yaml).
+
+```
+documents = read_yaml_file(yaml_path)
+```
+
+**Step 5:** Step 5: Create and deploy the Kubernetes resources.
+
+```
+core_api.create_namespaced_pod(body=pod, namespace="default")
+core_api.create_namespaced_service(namespace="default", body=service) 
+networking_v1.create_namespaced_ingress(namespace="default", body=ingress)
+```
+
 ## YAML Template (```challenge-template.yaml```)
 
 ### Components
