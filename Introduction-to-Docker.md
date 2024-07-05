@@ -19,7 +19,6 @@ Dockerizing an application involves creating a Docker image that contains everyt
 
 A Dockerfile is a script that contains a series of instructions on how to build a Docker image for your application.
 
-
 ```
 # Use the official Node.js image from the Docker Hub
 FROM node:14
@@ -63,45 +62,50 @@ docker run -p 3000:3000 my-node-app
 
 This command runs the container and maps port 3000 of the host to port 3000 of the container.
 
-Pushing Docker Images to a Repository
+## Pushing Docker Images to a Repository
 Once you have built your Docker image, you can push it to a Docker registry, such as Docker Hub, to share it with others or deploy it to a production environment.
 
-Login to Docker Hub
+**1. Login to Docker Hub **
 
 First, log in to your Docker Hub account.
 
-
-
+```
 docker login
+```
+
 You will be prompted to enter your Docker Hub username and password.
 
-Tag the Docker Image
+**2. Tag the Docker Image**
 
-
-
+```
 docker tag my-node-app your-dockerhub-username/my-node-app
-Push the Docker Image
+```
+
+**3. Push the Docker Image**
 
 Push the tagged image to Docker Hub.
 
-
-
+```
 docker push your-dockerhub-username/my-node-app
+```
+
 This command uploads your image to Docker Hub, making it available in your repository.
 
-Pulling the Docker Image
+**4. Pull the Docker Image**
 
 To run the image on another machine, you can pull it from Docker Hub.
 
-
-
+```
 docker pull your-dockerhub-username/my-node-app
+```
+
 Then, you can run the pulled image as a container.
 
-
-
+```
 docker run -p 3000:3000 your-dockerhub-username/my-node-app
-Conclusion
+```
+
+## Conclusion
 Docker is a powerful tool that simplifies the process of developing, shipping, and running applications. By containerizing applications, developers can ensure consistency across different environments, achieve greater portability, and scale their applications efficiently. Dockerizing an application involves creating a Dockerfile, building an image, and running it as a container. Pushing Docker images to a registry like Docker Hub allows for easy sharing and deployment of applications.
 
 This was just a brief overview/refresher on the basics of Docker. If Docker is completely new to you, we recommend taking a look at the following resources:
