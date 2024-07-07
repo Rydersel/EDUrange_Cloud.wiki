@@ -4,7 +4,7 @@
   ![SUPPORTED](https://img.shields.io/badge/SUPPORTED-28a745)
 
 - Web Challenges  
-  ![IN DEVELOPMENT](https://img.shields.io/badge/IN%20DEVELOPMENT-ffeb3b)
+  ![SUPPORTED](https://img.shields.io/badge/SUPPORTED-28a745)
 
 - Jailed Virtualized OS (Command Shell Access)  
   ![IN DEVELOPMENT](https://img.shields.io/badge/IN%20DEVELOPMENT-ffeb3b)
