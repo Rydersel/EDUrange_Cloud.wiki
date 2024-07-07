@@ -14,7 +14,7 @@
 
 * [Modules](Modules)
 
-* [Supported Challenge Types](Supported-Challenge-Types)
+* [Supported Challenge Types](Supported-Challenges)
 
 # Introduction to EDURange Cloud
 
