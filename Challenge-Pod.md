@@ -81,4 +81,17 @@ exec /bin/bash
 
 # Bridge
 
+The Bridge container acts as an intermediary between the WebOS and Challenge OS. It is a Python Flask application that maintains a WebSocket connection to receive commands from the WebOS and executes them in the Challenge OS.
+
+
+**Key Functionality:**
+
+* **Command Execution:** Receives commands from the WebOS, executes them in the Challenge OS, and returns the output.
+
+* **WebSocket Communication:** Handles real-time communication between the WebOS and the Challenge OS.
+
+**Below is a UML sequence diagram of the process of executing commands:**
+
+Open Execution-Diagram.svg
+Execution-Diagram.svg
 
