@@ -92,6 +92,8 @@ The Bridge container acts as an intermediary between the WebOS and Challenge OS.
 
 **Below is a UML sequence diagram of the process of executing commands:**
 
-Open Execution-Diagram.svg
-Execution-Diagram.svg
+![](https://github.com/Rydersel/EDUrange_Cloud/blob/master/assets/Execution-Diagram.svg)
+
+
+
 
