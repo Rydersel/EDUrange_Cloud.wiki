@@ -14,7 +14,7 @@ The challenge pod is dynamically created and deleted by the [Instance Manager ](
 
 The Challenge OS container is the main environment where the actual challenge runs. This container can run any operating system or software stack depending on the type of challenge. It could be a Debian-based system, a web server, a Python environment, or any other setup required for the challenge. The environment is isolated and secure, ensuring that users can only interact with it through the WebOS terminal.
 
-## Example Use Cases:
+## Example Use Cases
 
 * **Linux Environment:** A challenge that involves navigating and manipulating files within a Linux filesystem.
 
@@ -24,3 +24,17 @@ The Challenge OS container is the main environment where the actual challenge ru
 
 >[!NOTE] 
 >In the future we plan to add more ways of interacting with the challenge OS via the WebOS beyond the command line.
+
+## Two Main Components
+
+**1. Dockerfile:**
+
+* The Dockerfile defines the base image and the software stack needed for the challenge.
+
+* It installs necessary packages and sets up the environment.
+
+* It creates a user and sets up directories and files as needed for the challenge.
+
+
+
+
