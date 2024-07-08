@@ -67,18 +67,21 @@ curl -X POST http://<api-url>/api/start-challenge -H "Content-Type: application/
 
 **Request Payload:**
 
+```
 { "deployment_name": "name_of_the_deployment" }
+```
+
 **Response:**
 
-Success: Returns a message indicating the challenge has ended.
+* Success: Returns a message indicating the challenge has ended.
 
-Error: Returns an error message and status code 400 if the request payload is missing required keys.
+* Error: Returns an error message and status code 400 if the request payload is missing required keys.
 
 **Functionality:**
 
-Extracts ```deployment_name``` from the request payload.
+* Extracts ```deployment_name``` from the request payload.
 
-Calls ```delete_challenge_pod``` to delete the Kubernetes resources associated with the deployment.
+* Calls ```delete_challenge_pod``` to delete the Kubernetes resources associated with the deployment.
 
 Example:
 ```
