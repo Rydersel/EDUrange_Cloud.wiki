@@ -104,4 +104,4 @@ The WebOS container runs a Next.js application that provides a graphical interfa
 
 **Graphical Interface:** Simulates an operating system with various applications. This enhances user experience by providing a familiar environment for interacting with the challenges.
 
-
+Detailed documentation for the WebOS can be found [here](https://edurange.atlassian.net/wiki/spaces/EC/pages/3375498)
