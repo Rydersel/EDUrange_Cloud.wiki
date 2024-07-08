@@ -43,9 +43,9 @@ The Flask API provides two main endpoints: ```/api/start-challenge``` and ```/ap
 ```
 **Response:**
 
-Success**: Returns the deployment name and the challenge URL.
+* **Success:** Returns the deployment name and the challenge URL.
 
-Error: Returns an error message and status code 400 if the request payload is missing required keys.
+* **Error:** Returns an error message and status code 400 if the request payload is missing required keys.
 
 **Functionality:**
 
