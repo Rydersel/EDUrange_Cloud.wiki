@@ -94,6 +94,14 @@ The Bridge container acts as an intermediary between the WebOS and Challenge OS.
 
 ![](https://github.com/Rydersel/EDUrange_Cloud/blob/master/assets/Execution-Diagram.svg)
 
+# WebOS
+The WebOS container runs a Next.js application that provides a graphical interface simulating an operating system. Users interact with the challenge throught this simulated OS. The WebOS communicates with the challenge OS by sending commands to the Bridge container, which then executes these commands in the Challenge OS environment.
 
+ 
+**Key Functionality:**
+
+**Terminal Interaction:** Users type commands into the terminal app, which are sent to the Bridge container for execution. The terminal app provides a command-line interface (CLI) similar to what users would find on a real operating system.
+
+**Graphical Interface:** Simulates an operating system with various applications. This enhances user experience by providing a familiar environment for interacting with the challenges.
 
 
