@@ -49,11 +49,11 @@ The Flask API provides two main endpoints: ```/api/start-challenge``` and ```/ap
 
 **Functionality:**
 
-Extracts ```user_id``` and ```challenge_image``` from the request payload.
+* Extracts ```user_id``` and ```challenge_image``` from the request payload.
 
-Calls ```create_pod_service_and_ingress``` to create the necessary Kubernetes resources.
+* Calls ```create_pod_service_and_ingress``` to create the necessary Kubernetes resources.
 
-Returns the deployment name and challenge URL on success.
+* Returns the deployment name and challenge URL on success.
 
 Example:
 
