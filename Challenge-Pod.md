@@ -67,3 +67,18 @@ CMD ["/home/challengeuser/entrypoint.sh"]
 
 * Finally, the script starts a shell to allow users to interact with the environment.
 
+**Example entrypoint.sh for above simple file-wrangling challenge:**
+
+```
+#!/bin/bash
+# Write the flag to a hidden file
+echo "$FLAG" > /home/challengeuser/.hidden_flag.txt
+# Unset the FLAG environment variable
+unset FLAG
+# Start a shell
+exec /bin/bash
+```
+
+# Bridge
+
+
