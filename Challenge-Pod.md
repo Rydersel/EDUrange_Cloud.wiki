@@ -9,3 +9,15 @@ The challenge pod is dynamically created and deleted by the [Instance Manager ](
 **2. WebOS:** A Next.js web app that simulates the look of an operating system. Users interact with the challenge through this interface, specifically using the terminal app.
 
 **3. Bridge:** A Flask app that connects to the Challenge OS container via a WebSocket and facilitates command execution from the WebOS to the Challenge OS.
+
+# Challenge OS
+
+The Challenge OS container is the main environment where the actual challenge runs. This container can run any operating system or software stack depending on the type of challenge. It could be a Debian-based system, a web server, a Python environment, or any other setup required for the challenge. The environment is isolated and secure, ensuring that users can only interact with it through the WebOS terminal.
+
+## Example Use Cases:
+
+* **Linux Environment:** A challenge that involves navigating and manipulating files within a Linux filesystem.
+
+* **Web Server:** A challenge where users must interact with a running web server, finding and exploiting vulnerabilities.
+
+* **Python Environment:** A challenge that involves running Python scripts and solving problems within a Python-based environment.
