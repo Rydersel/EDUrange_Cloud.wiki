@@ -15,4 +15,4 @@ The challenge pod is dynamically created and deleted by the [Instance Manager](I
 The Challenge OS container is the main environment where the actual challenge runs. This container can run any operating system or software stack depending on the type of challenge. It could be a Debian-based system, a web server, a Python environment, or any other setup required for the challenge. The environment is isolated and secure, ensuring that users can only interact with it through the WebOS terminal.
 
 ## Example Use Cases
-*** Linux Environment**
+**Linux Environment**
