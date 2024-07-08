@@ -28,7 +28,6 @@ The Challenge OS container is the main environment where the actual challenge ru
 ## Two Main Components
 
 **1. Dockerfile:**
-
 * The Dockerfile defines the base image and the software stack needed for the challenge.
 * It installs necessary packages and sets up the environment.
 * It creates a user and sets up directories and files as needed for the challenge.
