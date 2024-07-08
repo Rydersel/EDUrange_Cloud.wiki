@@ -58,4 +58,12 @@ WORKDIR /home/challengeuser
 # Set the command to run the entrypoint script
 CMD ["/home/challengeuser/entrypoint.sh"]
 ```
+**2. Entrypoint Script**
+* The entrypoint script is executed when the container starts.
+
+* It writes the challenge flag to a hidden file within the container. The flag is passed as an environment variable (FLAG) to the container by the Instance Manager.
+
+* After writing the flag, the script unsets the FLAG environment variable to enhance security.
+
+* Finally, the script starts a shell to allow users to interact with the environment.
 
