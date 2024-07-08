@@ -95,21 +95,21 @@ This script contains functions that interact with the Kubernetes API to create a
 
 1. ```create_pod_service_and_ingress```
 
-Coordinates the creation of a pod, service, and ingress for a challenge environment.
+* Coordinates the creation of a pod, service, and ingress for a challenge environment.
 
-Generates a unique instance name and URL for each challenge.
+* Generates a unique instance name and URL for each challenge.
 
 2. ```create_challenge_pod```
 
-Reads the YAML template file to create Kubernetes resource specifications.
+* Reads the YAML template file to create Kubernetes resource specifications.
 
-Customizes the specifications with user-specific information and dynamically sets the challenge image.
+* Customizes the specifications with user-specific information and dynamically sets the challenge image.
 
-Creates a Kubernetes pod, service, and ingress object.
+* Creates a Kubernetes pod, service, and ingress object.
 
 3. ```delete_challenge_pod```
 
-Deletes the specified pod, service, and ingress from the Kubernetes cluster.
+* Deletes the specified pod, service, and ingress from the Kubernetes cluster.
 
 **Example Workflow**
 
@@ -173,7 +173,7 @@ networking_v1.delete_namespaced_ingress(name=f"ingress-{pod_name}", namespace="d
 
 **1. Pod**
 
-Defines the containers, images, ports, and security context for the challenge environment.
+* Defines the containers, images, ports, and security context for the challenge environment.
 
 ```
 apiVersion: v1
@@ -213,7 +213,7 @@ spec:
 
 **2. Service**
 
-Exposes the application running in the pod to other services within the cluster.Example:
+* Exposes the application running in the pod to other services within the cluster.Example:
 
 ```
 apiVersion: v1
@@ -232,7 +232,7 @@ spec:
 
 **3. Ingress**
 
-Manages external access to the services, typically HTTP. 
+* Manages external access to the services, typically HTTP. 
 
 ```
 apiVersion: networking.k8s.io/v1
