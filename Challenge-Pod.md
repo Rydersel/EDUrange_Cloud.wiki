@@ -21,3 +21,6 @@ The Challenge OS container is the main environment where the actual challenge ru
 * **Web Server:** A challenge where users must interact with a running web server, finding and exploiting vulnerabilities.
 
 * **Python Environment:** A challenge that involves running Python scripts and solving problems within a Python-based environment.
+
+[!NOTE] 
+> In the future we plan to add more ways of interacting with the challenge OS via the WebOS beyond the command line.
