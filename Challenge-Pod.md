@@ -32,6 +32,30 @@ The Challenge OS container is the main environment where the actual challenge ru
 * It installs necessary packages and sets up the environment.
 * It creates a user and sets up directories and files as needed for the challenge.
 
+**Example dockerfile for simple file-wrangling challenge:**
 
-
+```
+FROM debian:bullseye-slim
+# Install basic utilities
+RUN apt-get update && \
+    apt-get install -y --no-install-recommends \
+    curl \
+    wget \
+    vim \
+    git \
+    sudo && \
+    apt-get clean && \
+    rm -rf /var/lib/apt/lists/* /tmp/* /var/tmp/*
+# Create a user and set up directory structure
+RUN useradd -m -s /bin/bash challengeuser && \
+    mkdir -p /home/challengeuser/Documents /home/challengeuser/Downloads /home/challengeuser/Pictures
+# Copy the entrypoint script
+COPY entrypoint.sh /home/challengeuser/entrypoint.sh
+RUN chmod +x /home/challengeuser/entrypoint.sh
+# Switch to the new user
+USER challengeuser
+WORKDIR /home/challengeuser
+# Set the command to run the entrypoint script
+CMD ["/home/challengeuser/entrypoint.sh"]
+```
 
